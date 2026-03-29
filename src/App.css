@@ -1,0 +1,78 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html,
+body,
+#root {
+  height: 100%;
+  width: 100%;
+}
+body {
+  background-color: goldenrod;
+}
+.wrapper {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  gap: 1.5rem;
+  align-items: center;
+  justify-content: center;
+}
+.wrapper > button {
+  background-color: #111;
+  color: #fff;
+  border-radius: 5px;
+  border: 0;
+  padding: 0.8rem 1.7rem;
+  cursor: pointer;
+}
+.model-box {
+  max-width: 450px;
+  width: 100%;
+  background-color: gray;
+  color: #fff;
+  padding: 1rem;
+  border-radius: 8px;
+  text-align: center;
+  position: absolute;
+}
+.model-box h1 {
+  margin: 2rem 0;
+}
+.model-box p {
+  margin-bottom: 2rem;
+}
+.model-box .model-button {
+  margin-bottom: 2rem;
+}
+.model-button {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  justify-content: center;
+}
+.model-button button {
+  padding: 0.6rem 2rem;
+  border: 0;
+  border-radius: 5px;
+  cursor: pointer;
+  color: #fff;
+}
+.model-button button:first-child {
+  background-color: tomato;
+}
+.model-button button:last-child {
+  background-color: rgb(43, 200, 38);
+}
+.close-model {
+  position: absolute;
+  right: 8px;
+  top: 8px;
+  border-radius: 50%;
+  width: 30px;
+  height: 30px;
+  border: 0;
+  cursor: pointer;
+}
